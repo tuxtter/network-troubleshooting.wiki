@@ -1,6 +1,6 @@
-netcat
-ping
-nslookup
-nc
-traceroute
-ip
+## netcat
+## ping
+## nslookup
+## nc
+## traceroute
+## ip
